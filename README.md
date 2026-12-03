@@ -29,6 +29,9 @@ First, run this
 npm i
 # or
 npm install 
+
+Note: 'node_modules' folder is created. 
+without this folder application will not run.
 ```
 
 
