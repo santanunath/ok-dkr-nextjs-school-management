@@ -8,7 +8,10 @@ RUN npm install
 
 COPY .  .
 
-RUN npm run build
+RUN npm run build #prod environment 
+
+#RUN npm run dev #dev environment 
+
 
 #EXPOSE 3000
 
