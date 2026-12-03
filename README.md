@@ -4,7 +4,7 @@
 
 ## Tested: OK (on my Rpi 3b+)
 
-### No DB used. Static data in array
+### No DB used. Used Static data in array
 
 ## Tech Stack
 - Nextjs v14.2.11 Reactjs v18.2.0
